@@ -1,5 +1,17 @@
-datasets == 3.3.2
-openai == 1.63.2
-sentence-transformers == 3.4.1
-tqdm == 4.67.1
-torch == 2.5.1
+# Core (label generation + clustering)
+tqdm>=4.66
+openai>=1.40          # OpenAI, vLLM, Ollama, LM Studio, llama.cpp (any OpenAI-compatible server)
+
+# Optional providers: install only what you use
+anthropic>=0.40       # LLM("claude-...")
+google-genai>=1.0     # LLM("gemini-...")
+
+# Evaluation metrics (hicode.evaluate, theme/segment precision & recall)
+sentence-transformers>=3.0
+numpy
+
+# demo.ipynb only
+datasets>=3.0
+
+# Tests
+pytest
